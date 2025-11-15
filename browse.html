@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Comics - ComicVerse Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">ComicVerse</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="browse.html">Browse</a></li>
+      <li><a href="cart.html">Cart</a></li>
+    </ul>
+  </nav>
+
+  <section class="browse-controls">
+    <select id="filter-publisher">
+      <option value="all">All Publishers</option>
+      <option value="Marvel">Marvel</option>
+      <option value="DC">DC</option>
+      <option value="Image">Image</option>
+    </select>
+
+    <select id="sort-comics">
+      <option value="price-asc">Price: Low → High</option>
+      <option value="price-desc">Price: High → Low</option>
+      <option value="title-asc">Title: A → Z</option>
+      <option value="title-desc">Title: Z → A</option>
+    </select>
+  </section>
+
+  <section class="comic-grid" id="comic-list"></section>
+
+  <footer>
+    <p>&copy; 2025 ComicVerse Hub. All rights reserved.</p>
+  </footer>
+
+  <script src="js/comics.js"></script>
+  <script src="js/browse.js"></script>
+</body>
+</html>
